@@ -1,0 +1,74 @@
+.root {
+    -fx-background-color: #f4f1ea;
+    -fx-font-size: 14px;
+}
+
+.title {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b2b2b;
+}
+
+.subtitle {
+    -fx-text-fill: #6b6b6b;
+}
+
+.status {
+    -fx-font-size: 17px;
+    -fx-text-fill: #333333;
+}
+
+.message {
+    -fx-text-fill: #555555;
+}
+
+.error {
+    -fx-text-fill: #c0392b;
+}
+
+.main-button {
+    -fx-background-color: #2f6fdf;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 28 8 28;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.main-button:hover {
+    -fx-background-color: #2559b8;
+}
+
+/* the board is disabled when it's not our turn, but it should not look faded */
+.board:disabled, .cell:disabled {
+    -fx-opacity: 1;
+}
+
+.cell {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #cfc8ba;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.cell:hover {
+    -fx-background-color: #fbf8f1;
+}
+
+.cell.x {
+    -fx-text-fill: #2f6fdf;
+}
+
+.cell.o {
+    -fx-text-fill: #d9483b;
+}
+
+.cell.win {
+    -fx-background-color: #ffe9a8;
+    -fx-border-color: #e0b400;
+}
